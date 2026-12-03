@@ -744,13 +744,13 @@
     },
     {
       "path": "LICENSE-APACHE",
-      "bytes": 10385,
-      "sha256": "7adc24f332b9bd73875c2d3d2510831160a06fc14383d7c1df50aa5b51275ed3"
+      "bytes": 10387,
+      "sha256": "c5813f28999f6d82664598f4e6e46474114bb380142a54feca33b1da6797d028"
     },
     {
       "path": "LICENSE-MIT",
-      "bytes": 1063,
-      "sha256": "5582007f9408ac6532e7f16d0405ee34f0ca2cb278114d6b676125e75ee83f1f"
+      "bytes": 1070,
+      "sha256": "183834081198eca8b68ccc07c3b92c3be71d7b0fdd0d1604eaa9e9447643d799"
     },
     {
       "path": "README.md",
